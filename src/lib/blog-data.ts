@@ -329,4 +329,42 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-merge-and-split-pdf-files-without-uploading-online",
+    title: "How to Merge and Split PDF Files Online Without Uploading Documents",
+    description:
+      "Combine resumes, contracts, and scanned HR records or extract specific PDF pages 100% locally in your browser—no cloud uploads, no watermarks, and no page limits.",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    category: "PDF Workflow",
+    relatedTool: { href: "/pdf-tools", label: "Open Free PDF Toolkit" },
+    sections: [
+      {
+        heading: "Why Client-Side PDF Processing Protects Sensitive Records",
+        paragraphs: [
+          "Every day, people combine tax forms, employee onboarding packets, bank statements, and signed contracts into a single PDF. Most free online PDF editors upload your files to third-party servers before processing them, creating unnecessary privacy exposure for confidential records.",
+          "With PixelForge's browser-based PDF Toolkit, your PDF files stay inside local browser memory from start to finish. Nothing is transmitted over the internet, making it a safer choice for HR records, legal paperwork, and personal IDs.",
+        ],
+      },
+      {
+        heading: "How to Merge Multiple PDFs in Custom Order",
+        paragraphs: [
+          "Open PixelForge PDF Toolkit and stay on the Merge PDF tab. Select two or more PDF files from your computer or phone, then use the up and down arrows to arrange them in the exact sequence you need—such as placing a cover letter ahead of your resume and certificates.",
+          "Click Merge & Download PDF to generate a clean combined document in seconds with zero watermarks.",
+        ],
+      },
+      {
+        heading: "How to Extract Only the Pages You Need",
+        paragraphs: [
+          "If you have a 50-page report or statement and only need pages 1 to 3 plus page 8, switch to the Split / Extract tab. Upload the PDF, enter a simple range like 1-3, 8, and download a lightweight PDF containing only those exact pages.",
+        ],
+      },
+      {
+        heading: "Add Page Numbers or Watermarks Before Sharing",
+        paragraphs: [
+          "Before sending a proposal or draft to a client, you can also stamp a subtle diagonal watermark (such as DRAFT or CONFIDENTIAL) or insert clean footer page numbers (1 / 10) right in the same workspace.",
+        ],
+      },
+    ],
+  },
 ];
